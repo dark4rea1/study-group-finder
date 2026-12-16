@@ -142,8 +142,8 @@ Project idea and initial requirements.
 
 ## 📸 Screenshots
 
-> Add your screenshots here, for example: student dashboard, find a group, Course Admin review.
->
+> <img width="1280" height="589" alt="image" src="https://github.com/user-attachments/assets/71810729-b82b-4cd7-bbc8-b6cd5a99fdd9" />
+> <img width="1280" height="594" alt="image" src="https://github.com/user-attachments/assets/56b8b21e-3085-43ac-ac62-63917cbc1a1c" />
 > <img width="1280" height="587" alt="image" src="https://github.com/user-attachments/assets/af7af3d7-d3da-49bf-9903-583a0b7f4287" />
 
 
