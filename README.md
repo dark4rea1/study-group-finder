@@ -19,6 +19,7 @@
 
 - [Why Study Group Finder?](#-why-study-group-finder)
 - [Try It Live](#-try-it-live)
+- [Project Video](#-project-video)
 - [How It Works](#-how-it-works)
 - [Features](#-features)
 - [Roles](#-roles)
@@ -48,6 +49,16 @@ Study Group Finder brings everyone together in one friendly place:
 | 🧑‍🎓 Student | 👨‍🏫 Teacher | 🛡️ Super Admin |
 |---|---|---|
 | [Open the student portal](https://study-group-finder-f60b2.web.app/) | [Open the teacher portal](https://study-group-finder-f60b2.web.app/teacher.html) | [Open the admin portal](https://study-group-finder-f60b2.web.app/admin.html) |
+
+## 🎥 Project Video
+
+<div align="center">
+
+[![Watch the project video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+
+▶️ **Click the image to watch the full project video (10 minutes)**
+
+</div>
 
 ## 🧭 How It Works
 
@@ -96,7 +107,8 @@ Security rules decide what each role can read or change, so permissions are chec
 
 ## 🗄️ Database
 
-Cloud Firestore collections: `users`, `profiles`, `courses`, `enrollments`, `groups`, and `activityLogs`.
+Cloud Firestore collections: `users`, `profiles`, `courses`, `enrollments`, `groups`, `requests`, `activityLogs`, and `config`.
+Group members and Course Admins are stored as lists inside `groups` and `courses`.
 
 ## 🧪 Quality and Testing
 
@@ -112,14 +124,14 @@ Our project grew step by step. Here is what each milestone contains and where to
 
 | # | Milestone | Date | What it is |
 |---|---|---|---|
-| 1️⃣ | **Milestone 1** | 17 Oct 2026 | First delivery: project start and initial requirements |
+| 1️⃣ | **Milestone 1** | 17 Oct 2026 | Project overview, goals, and description |
 | 2️⃣ | **Milestone 2** | 11 Dec 2026 | Requirements package, modeling package, and team contribution |
-| 3️⃣ | **Final Milestone** | Dec 2026 | Working prototype, plan, risks, testing, demo, and presentation |
+| 3️⃣ | **Final Milestone** | Dec 2026 | Working prototype, plan, risks, testing, video, and presentation |
 
 ### 1️⃣ Milestone 1: Getting Started 🌱
 
-Project idea and initial requirements.
-📁 [`docs/milestone-1/`](docs/milestone-1/)
+Project overview and goals: the problem, the target users (cybersecurity students and course teachers), and the main scope.
+📄 [`milestone1-project-overview.pdf`](docs/milestone-1/milestone1-project-overview.pdf)
 
 ### 2️⃣ Milestone 2: Requirements and Modeling 📐
 
@@ -130,22 +142,23 @@ Project idea and initial requirements.
 | **Part 3: Team Contribution** | Who did what in the team | [`part3-team-contribution.pdf`](docs/milestone-2/part3-team-contribution.pdf) |
 | **Full package** | All parts of Milestone 2 in one PDF | [`milestone2-full.pdf`](docs/milestone-2/milestone2-full.pdf) |
 
-### 3️⃣ Final Milestone: Plan, Quality, and Demo 🎉
+### 3️⃣ Final Milestone: Plan, Quality, and Video 🎉
 
 | Deliverable | What is inside | File |
 |---|---|---|
 | **Project package** | Project plan, roles and responsibilities, and a risk register with 10 risks | [`final-project-document.docx`](docs/final/final-project-document.docx) |
 | **Test workbook** | Test plan, 24 test cases (normal, edge, negative), schedule, and traceability matrix | [`Study_Group_Finder_Test_Workbook_Enhanced.xlsx`](tests/Study_Group_Finder_Test_Workbook_Enhanced.xlsx) |
 | **Final presentation** | Slides on the problem, idea, requirements, design, implementation, testing, and lessons learned | [`final-presentation.pptx`](docs/final/final-presentation.pptx) |
-| **Demo video** | A short video of the main features working | [Watch the demo](ADD-VIDEO-LINK-HERE) |
+| **Project video** | A 10-minute video presenting the project, its design, testing, and results | [Watch the video](https://www.youtube.com/watch?v=VIDEO_ID) |
 | **Working prototype** | Three portals: student, teacher, and admin | [Open the app](https://study-group-finder-f60b2.web.app/) |
 
 ## 📸 Screenshots
 
-> <img width="1280" height="589" alt="image" src="https://github.com/user-attachments/assets/71810729-b82b-4cd7-bbc8-b6cd5a99fdd9" />
-> <img width="1280" height="594" alt="image" src="https://github.com/user-attachments/assets/56b8b21e-3085-43ac-ac62-63917cbc1a1c" />
-> <img width="1280" height="587" alt="image" src="https://github.com/user-attachments/assets/af7af3d7-d3da-49bf-9903-583a0b7f4287" />
+<img width="1280" height="589" alt="Screenshot 1" src="https://github.com/user-attachments/assets/71810729-b82b-4cd7-bbc8-b6cd5a99fdd9" />
 
+<img width="1280" height="594" alt="Screenshot 2" src="https://github.com/user-attachments/assets/56b8b21e-3085-43ac-ac62-63917cbc1a1c" />
+
+<img width="1280" height="587" alt="Screenshot 3" src="https://github.com/user-attachments/assets/af7af3d7-d3da-49bf-9903-583a0b7f4287" />
 
 ## 📁 Repository Contents
 
@@ -155,22 +168,27 @@ study-group-finder/
 ├── 💻 index.html           (student portal)
 ├── 💻 teacher.html         (teacher portal)
 ├── 💻 admin.html           (super admin portal)
+├── 🎨 style.css
+├── ⚙️ script.js
+├── 🌗 theme.js
+├── 🔥 firebase-config.js
 ├── 📂 docs/
-│   ├── 📂 milestone-1/
+│   ├── 📂 milestone-1/     (project overview)
 │   ├── 📂 milestone-2/     (part 1, part 2, part 3, full package)
 │   └── 📂 final/           (project document, presentation)
-├── 📂 tests/               (test workbook)
-└── 📂 screenshots/
+└── 📂 tests/               (test workbook)
 ```
 
 ## 👨‍💻 Meet the Team
+
+**Team Study Connect** 🤝
 
 | 😎 Name | 🆔 ID | 💪 Focus |
 |---|---|---|
 | **Isam Saed Muwahid** | 12505049 | Implementation, planning, and risk management |
 | **Omar Haitham Yassen** | 12429101 | Requirements, modeling, and testing |
 
-🎓 Software Engineering project at An-Najah National University, supervised by **Dr. Khitam Qadiri** (December 2026).
+🎓 Software Engineering project at An-Najah National University, supervised by **Dr. Khitam Qadri** (December 2026).
 
 ---
 
