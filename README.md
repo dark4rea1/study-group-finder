@@ -54,7 +54,7 @@ Study Group Finder brings everyone together in one friendly place:
 
 <div align="center">
 
-[![Watch the project video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the project video]([https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID](https://youtu.be/l2ucRwncICM))
 
 ▶️ **Click the image to watch the full project video (10 minutes)**
 
