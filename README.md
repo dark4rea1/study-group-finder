@@ -144,7 +144,8 @@ Project idea and initial requirements.
 
 > Add your screenshots here, for example: student dashboard, find a group, Course Admin review.
 >
-> `![Student dashboard](screenshots/dashboard.png)`
+> `<img width="1280" height="587" alt="image" src="https://github.com/user-attachments/assets/af7af3d7-d3da-49bf-9903-583a0b7f4287" />
+`
 
 ## 📁 Repository Contents
 
