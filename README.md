@@ -15,9 +15,27 @@
 
 ---
 
+## 📑 Table of Contents
+
+- [Why Study Group Finder?](#-why-study-group-finder)
+- [Try It Live](#-try-it-live)
+- [How It Works](#-how-it-works)
+- [Features](#-features)
+- [Roles](#-roles)
+- [Tech Stack](#️-tech-stack)
+- [Architecture](#️-architecture)
+- [Database](#️-database)
+- [Quality and Testing](#-quality-and-testing)
+- [Project Milestones](#-project-milestones)
+- [Screenshots](#-screenshots)
+- [Repository Contents](#-repository-contents)
+- [Meet the Team](#-meet-the-team)
+
 ## 🌟 Why Study Group Finder?
 
 Ever wanted to study with classmates but had no idea who to ask? 🤔
+Students in the same course often have no organized way to find each other. Groups form informally, places are unclear, membership is not controlled, and teachers cannot see which groups exist.
+
 Study Group Finder brings everyone together in one friendly place:
 
 - 🔎 **Find** groups for your course in seconds
@@ -43,7 +61,7 @@ Study Group Finder brings everyone together in one friendly place:
 - 🔐 University-email sign-up with email verification, password reset, and Google sign-in
 - 👩‍🏫 Teacher accounts approved by the Super Admin
 - 🏫 Course management: create, edit, activate, and assign 1 to 3 Course Admins
-- 📬 Course requests, group proposals, and join requests with approval flow
+- 📬 Course requests, group proposals, and join requests with an approval flow
 - 🔍 Search and filter approved groups by text, course, and type
 - 🚦 Smart capacity control: full, closed, or cancelled groups block approvals
 - 📊 A dashboard for each role and an activity log of decisions
@@ -86,17 +104,63 @@ Cloud Firestore collections: `users`, `profiles`, `courses`, `enrollments`, `gro
 |---|---|---|
 | 43 (32 functional, 11 non-functional) | 24 manual cases | 11 normal · 5 edge · 8 negative |
 
-Every functional requirement is linked to a test case in the traceability matrix (`Study_Group_Finder_Test_Workbook_Enhanced.xlsx`). ✅
+Every functional requirement is linked to a test case in the traceability matrix (see the test workbook below). ✅
+
+## 🏁 Project Milestones
+
+Our project grew step by step. Here is what each milestone contains and where to find it. 🗺️
+
+| # | Milestone | Date | What it is |
+|---|---|---|---|
+| 1️⃣ | **Milestone 1** | 17 Oct 2026 | First delivery: project start and initial requirements |
+| 2️⃣ | **Milestone 2** | 11 Dec 2026 | Requirements package, modeling package, and team contribution |
+| 3️⃣ | **Final Milestone** | Dec 2026 | Working prototype, plan, risks, testing, demo, and presentation |
+
+### 1️⃣ Milestone 1: Getting Started 🌱
+
+Project idea and initial requirements.
+📁 [`docs/milestone-1/`](docs/milestone-1/)
+
+### 2️⃣ Milestone 2: Requirements and Modeling 📐
+
+| Part | What is inside | File |
+|---|---|---|
+| **Part 1: Requirements Package** | Software Requirements Specification (32 functional and 11 non-functional requirements), user stories and backlog, use cases, UI wireframes, and a requirements traceability matrix | [`part1-requirements.docx`](docs/milestone-2/part1-requirements.docx) |
+| **Part 2: Modeling Package** | UML diagrams: context diagram, class diagram, and sequence diagram (join a group) | [`part2-modeling.pdf`](docs/milestone-2/part2-modeling.pdf) and the editable [`part2-modeling.drawio`](docs/milestone-2/part2-modeling.drawio) |
+| **Part 3: Team Contribution** | Who did what in the team | [`part3-team-contribution.pdf`](docs/milestone-2/part3-team-contribution.pdf) |
+| **Full package** | All parts of Milestone 2 in one PDF | [`milestone2-full.pdf`](docs/milestone-2/milestone2-full.pdf) |
+
+### 3️⃣ Final Milestone: Plan, Quality, and Demo 🎉
+
+| Deliverable | What is inside | File |
+|---|---|---|
+| **Project package** | Project plan, roles and responsibilities, and a risk register with 10 risks | [`final-project-document.docx`](docs/final/final-project-document.docx) |
+| **Test workbook** | Test plan, 24 test cases (normal, edge, negative), schedule, and traceability matrix | [`Study_Group_Finder_Test_Workbook_Enhanced.xlsx`](tests/Study_Group_Finder_Test_Workbook_Enhanced.xlsx) |
+| **Final presentation** | Slides on the problem, idea, requirements, design, implementation, testing, and lessons learned | [`final-presentation.pptx`](docs/final/final-presentation.pptx) |
+| **Demo video** | A short video of the main features working | [Watch the demo](ADD-VIDEO-LINK-HERE) |
+| **Working prototype** | Three portals: student, teacher, and admin | [Open the app](https://study-group-finder-f60b2.web.app/) |
 
 ## 📸 Screenshots
 
 > Add your screenshots here, for example: student dashboard, find a group, Course Admin review.
+>
+> `![Student dashboard](screenshots/dashboard.png)`
 
 ## 📁 Repository Contents
 
-- 📄 `docs/`: requirements, modeling package, and final project document
-- 🧪 `tests/`: test workbook (test plan, test cases, traceability matrix)
-- 💻 Source files: `index.html`, `teacher.html`, `admin.html`, and supporting scripts and styles
+```
+study-group-finder/
+├── 📄 README.md
+├── 💻 index.html           (student portal)
+├── 💻 teacher.html         (teacher portal)
+├── 💻 admin.html           (super admin portal)
+├── 📂 docs/
+│   ├── 📂 milestone-1/
+│   ├── 📂 milestone-2/     (part 1, part 2, part 3, full package)
+│   └── 📂 final/           (project document, presentation)
+├── 📂 tests/               (test workbook)
+└── 📂 screenshots/
+```
 
 ## 👨‍💻 Meet the Team
 
