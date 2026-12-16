@@ -54,7 +54,7 @@ Study Group Finder brings everyone together in one friendly place:
 
 <div align="center">
 
-[![Watch the project video]([https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID](https://youtu.be/l2ucRwncICM))
+[![Watch the project video](https://img.youtube.com/vi/l2ucRwncICM/maxresdefault.jpg)](https://youtu.be/l2ucRwncICM)
 
 ▶️ **Click the image to watch the full project video (10 minutes)**
 
@@ -149,7 +149,7 @@ Project overview and goals: the problem, the target users (cybersecurity student
 | **Project package** | Project plan, roles and responsibilities, and a risk register with 10 risks | [`final-project-document.docx`](docs/final/final-project-document.docx) |
 | **Test workbook** | Test plan, 24 test cases (normal, edge, negative), schedule, and traceability matrix | [`Study_Group_Finder_Test_Workbook_Enhanced.xlsx`](tests/Study_Group_Finder_Test_Workbook_Enhanced.xlsx) |
 | **Final presentation** | Slides on the problem, idea, requirements, design, implementation, testing, and lessons learned | [`final-presentation.pptx`](docs/final/final-presentation.pptx) |
-| **Project video** | A 10-minute video presenting the project, its design, testing, and results | [Watch the video](https://www.youtube.com/watch?v=VIDEO_ID) |
+| **Project video** | A 10-minute video presenting the project, its design, testing, and results | [Watch the video](https://youtu.be/l2ucRwncICM) |
 | **Working prototype** | Three portals: student, teacher, and admin | [Open the app](https://study-group-finder-f60b2.web.app/) |
 
 ## 📸 Screenshots
