@@ -1,76 +1,118 @@
-# Study Group Finder
+<div align="center">
 
-A responsive web application that helps cybersecurity students at An-Najah National University find, propose, and join study groups for their courses. Teachers approve courses and groups, and a Super Admin manages the platform.
+# 📚 Study Group Finder
 
-Software Engineering course project (Dr. Khitam Qadiri), December 2026.
+### Find your study buddies. Build your group. Ace your courses! 🚀
 
-## Live Demo
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-success?style=for-the-badge&logo=firebase&logoColor=white)](https://study-group-finder-f60b2.web.app/)
+![Firebase](https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore%20%7C%20Hosting-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-HTML%20%7C%20CSS%20%7C%20JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Scrum](https://img.shields.io/badge/Process-Scrum-blue?style=for-the-badge)
 
-| Portal | Role | Link |
+*A responsive web app that helps cybersecurity students at An-Najah National University find, propose, and join study groups for their courses.* 🎓
+
+</div>
+
+---
+
+## 🌟 Why Study Group Finder?
+
+Ever wanted to study with classmates but had no idea who to ask? 🤔
+Study Group Finder brings everyone together in one friendly place:
+
+- 🔎 **Find** groups for your course in seconds
+- ✍️ **Propose** your own study or project group
+- 🤝 **Join** with one click and let your teacher approve
+- 👀 **Stay organized**: teachers see every group in their courses
+
+## 🎬 Try It Live
+
+| 🧑‍🎓 Student | 👨‍🏫 Teacher | 🛡️ Super Admin |
 |---|---|---|
-| Student | Student | https://study-group-finder-f60b2.web.app/ |
-| Teacher | Course Admin | https://study-group-finder-f60b2.web.app/teacher.html |
-| Admin | Super Admin | https://study-group-finder-f60b2.web.app/admin.html |
+| [Open the student portal](https://study-group-finder-f60b2.web.app/) | [Open the teacher portal](https://study-group-finder-f60b2.web.app/teacher.html) | [Open the admin portal](https://study-group-finder-f60b2.web.app/admin.html) |
 
-## The Problem
+## 🧭 How It Works
 
-Students in the same course have no organized way to find each other. Study groups are arranged informally, so places are unclear, membership is not controlled, and course staff cannot see which groups exist.
+1. 📝 **Sign up** with your `@stu.najah.edu` email and verify it
+2. 📘 **Request a course** and wait for your Course Admin to approve
+3. 💡 **Propose a group** (2 to 12 members) or **search** for an existing one
+4. ✅ **Get approved** by the Course Admin and start studying together!
 
-## Features
+## ✨ Features
 
-- Registration restricted to `@stu.najah.edu` emails, with email verification, password reset, and Google sign-in
-- Teacher registration with Super Admin approval before login
-- Course management: create, edit, activate or deactivate courses, allow project groups, and assign 1 to 3 Course Admins per course
-- Course requests approved by a Course Admin
-- Group proposals (capacity 2 to 12) that stay Pending until approved
-- Search and filter approved groups, join requests, and leave group
-- Capacity control: a full, closed, or cancelled group blocks approvals
-- Role-based dashboards and an activity log of approvals and rejections
-- Light and dark display modes
-- Works on screens from 360 px wide
+- 🔐 University-email sign-up with email verification, password reset, and Google sign-in
+- 👩‍🏫 Teacher accounts approved by the Super Admin
+- 🏫 Course management: create, edit, activate, and assign 1 to 3 Course Admins
+- 📬 Course requests, group proposals, and join requests with approval flow
+- 🔍 Search and filter approved groups by text, course, and type
+- 🚦 Smart capacity control: full, closed, or cancelled groups block approvals
+- 📊 A dashboard for each role and an activity log of decisions
+- 🌗 Light and dark modes with your favorite accent color
+- 📱 Works on screens from 360 px wide
 
-## Roles
+## 👥 Roles
 
-| Role | What they can do |
+| Role | Superpowers |
 |---|---|
-| Student | Request courses, propose groups, search and join groups |
-| Teacher (Course Admin) | Review course requests, proposals, and join requests for assigned courses; manage groups |
-| Super Admin | Approve teachers, manage courses, assign Course Admins, view the activity log |
+| 🧑‍🎓 **Student** | Request courses, propose groups, search and join groups |
+| 👨‍🏫 **Teacher (Course Admin)** | Review course requests, proposals, and join requests; manage groups |
+| 🛡️ **Super Admin** | Approve teachers, manage courses, assign Course Admins, view the activity log |
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- **Front-end:** HTML, CSS, JavaScript
-- **Back-end:** Firebase Authentication, Cloud Firestore, Firestore security rules
-- **Hosting:** Firebase Hosting
-- **Process:** Scrum (incremental development), Discord for team coordination
+| Layer | Tools |
+|---|---|
+| 🎨 Front-end | HTML, CSS, JavaScript |
+| ⚙️ Back-end | Firebase Authentication, Cloud Firestore, security rules |
+| ☁️ Hosting | Firebase Hosting |
+| 🔄 Process | Scrum, with Discord for team chats |
 
-## Architecture
+## 🏗️ Architecture
 
-Three role-based portals served by Firebase Hosting connect to Firebase. Security rules decide what each role can read or change, so permissions are checked on the server and not only in the interface.
+```
+👤 Users  ──►  🌐 Three role-based portals  ──►  🔥 Firebase
+(Student, Teacher, Admin)   (Firebase Hosting)    (Auth + Firestore + Security Rules)
+```
 
-## Database (Cloud Firestore)
+Security rules decide what each role can read or change, so permissions are checked on the server too. 🔒
 
-Collections: `users`, `profiles`, `courses`, `enrollments`, `groups`, `activityLogs`.
+## 🗄️ Database
 
-## Quality and Testing
+Cloud Firestore collections: `users`, `profiles`, `courses`, `enrollments`, `groups`, and `activityLogs`.
 
-- 43 requirements: 32 functional and 11 non-functional
-- 24 manual test cases (11 normal, 5 edge, 8 negative) linked to the requirements in a traceability matrix
-- Test workbook: `Study_Group_Finder_Test_Workbook_Enhanced.xlsx`
+## 🧪 Quality and Testing
 
-## Repository Contents
-
-- `docs/` Requirements, modeling package, final project document
-- `tests/` Test workbook (test plan, test cases, traceability matrix)
-- Source files: `index.html`, `teacher.html`, `admin.html`, and supporting scripts and styles
-
-## Team
-
-| Name | Student ID | Main Responsibility |
+| 📋 Requirements | 🧪 Test cases | 🎯 Types |
 |---|---|---|
-| Isam Saed Muwahid | 12505049 | Implementation, planning, and risk management |
-| Omar Haitham Yassen | 12429101 | Requirements, modeling, and testing |
+| 43 (32 functional, 11 non-functional) | 24 manual cases | 11 normal · 5 edge · 8 negative |
 
-## License
+Every functional requirement is linked to a test case in the traceability matrix (`Study_Group_Finder_Test_Workbook_Enhanced.xlsx`). ✅
 
-Academic project. Add a license here if you plan to share the code publicly.
+## 📸 Screenshots
+
+> Add your screenshots here, for example: student dashboard, find a group, Course Admin review.
+
+## 📁 Repository Contents
+
+- 📄 `docs/`: requirements, modeling package, and final project document
+- 🧪 `tests/`: test workbook (test plan, test cases, traceability matrix)
+- 💻 Source files: `index.html`, `teacher.html`, `admin.html`, and supporting scripts and styles
+
+## 👨‍💻 Meet the Team
+
+| 😎 Name | 🆔 ID | 💪 Focus |
+|---|---|---|
+| **Isam Saed Muwahid** | 12505049 | Implementation, planning, and risk management |
+| **Omar Haitham Yassen** | 12429101 | Requirements, modeling, and testing |
+
+🎓 Software Engineering project at An-Najah National University, supervised by **Dr. Khitam Qadiri** (December 2026).
+
+---
+
+<div align="center">
+
+Made with ❤️, ☕, and lots of late-night Discord calls.
+
+⭐ If you like the project, give it a star!
+
+</div>
